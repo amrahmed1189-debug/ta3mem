@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دراسة أداء الأكشاك</title>
+
+<!-- خط Cairo -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: #eeeeee;
+    margin: 0;
+    padding: 25px 10px;
+    direction: rtl;
+  }
+
+  /* زر الطباعة */
+  .btn-print {
+    display: block;
+    background: #d8a74a;
+    color: #000;
+    padding: 12px 28px;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 10px;
+    margin: 0 auto 25px auto;
+    text-align: center;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+  }
+
+  .btn-print:hover {
+    background: #b98a34;
+  }
+
+  @media print {
+    .btn-print {
+      display: none;
+    }
+  }
+
+  /* الإطار الذهبي الخارجي */
+  .border-wrap {
+    max-width: 900px;
+    margin: auto;
+    background: linear-gradient(#d8a74a, #b8862a);
+    padding: 8px;
+    border-radius: 18px;
+  }
+
+  .container {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px 45px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+    line-height: 2.0;
+    font-size: 22px;
+  }
+
+  .title {
+    background: linear-gradient(to left, #000, #4a4a4a);
+    color: #f7d488;
+    text-align: center;
+    padding: 22px;
+    border-radius: 12px;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 35px;
+  }
+
+  .gold-box {
+    background: #fff8e6;
+    border-right: 8px solid #d8a74a;
+    padding: 22px 26px;
+    border-radius: 12px;
+    font-size: 21px;
+    font-weight: 600;
+    margin-top: 20px;
+  }
+
+  .footer {
+    margin-top: 35px;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: left;
+    color: #000;
+  }
+
+  .brand {
+    margin-top: 8px;
+    color: #555;
+    font-size: 20px;
+    font-weight: 700;
+  }
+</style>
+
+</head>
+<body>
+
+<!-- زر الطباعة -->
+<button class="btn-print" onclick="window.print()">🖨️ طباعة التعميم</button>
+
+<div class="border-wrap">
+<div class="container">
+
+  <div class="title">طلب دراسة عن أداء الأكشاك</div>
+
+  <p><strong>السادة / مدراء الأقاليم&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;المحترمين</strong></p>
+  <p><strong>السادة / مدراء المناطق&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;المحترمين</strong></p>
+
+  <p>تحية طيبة وبعد ،،،</p>
+
+  <div class="gold-box">
+    نحيطكم علماً بأنه بعد دراسة أداء الأكشاك لدى الماجد للعود مقارنة بالمنافسين،  
+    لوحظ وجود <strong>انخفاض في أداء الأكشاك لدينا</strong> مقارنة بالمنافسين.  
+    <br><br>
+    وبناءً عليه، وحسب توجيهات الإدارة العليا، يرجى مشكورين – للأهمية العاجلة – مشاركتنا التالي:
+  </div>
+
+  <div class="gold-box">
+    <strong>دراسة عامة عن الأكشاك، بحيث تشمل المحاور التالية:</strong><br><br>
+
+    • نقاط القوة لدى المنافس في قطاع الأكشاك.<br>
+    • نقاط الضعف لدينا من وجهة نظركم.<br>
+    • الفرص المتاحة للتفوق على المنافسين في قطاع الأكشاك.<br><br>
+
+    🔸 <strong>ملاحظة:</strong> يرجى تقديم الدراسة على <strong>النموذج المرفق فقط</strong>.
+  </div>
+
+  <div class="footer">
+    جزيل الشكر والتقدير  
+    <div class="brand">الإدارة العامة – الماجد للعود</div>
+  </div>
+
+</div>
+</div>
+
+</body>
+</html>
